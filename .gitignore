@@ -1,0 +1,33 @@
+# Ignore macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Ignore skill package files
+*.skill
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Ignore log files
+*.log
+
+# Ignore test images
+/test-images/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.iml
+
+# Ignore OS generated files
+Thumbs.db
+Desktop.ini
